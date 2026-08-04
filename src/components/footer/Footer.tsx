@@ -91,7 +91,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 pt-6 border-t border-zinc-200 dark:border-zinc-800 text-center text-xs text-zinc-400">
-          © {new Date().getFullYear()} Digital Food Menu. All rights reserved.
+          © {new Date().getFullYear()} Forkful. All rights reserved.
         </div>
       </div>
     </footer>

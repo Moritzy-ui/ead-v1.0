@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Dish } from '@/types/dish';
-import { searchDishes } from '@/api/mealdb';
+import { searchDishes } from '@/api/recipes';
 
 export function useDishes(initialQuery: string = '') {
   const [dishes, setDishes] = useState<Dish[]>([]);

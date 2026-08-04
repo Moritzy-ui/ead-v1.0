@@ -81,7 +81,7 @@ export function PremiumHero({ dishes, onScrollToFilters }: PremiumHeroProps) {
       {/* ── Статичный фон кухни ──────────────────────────────────────── */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1920&q=80"
+          src="/hero-kitchen.jpg"
           alt="Kitchen"
           className="w-full h-full object-cover opacity-40 dark:opacity-20"
         />
@@ -94,7 +94,7 @@ export function PremiumHero({ dishes, onScrollToFilters }: PremiumHeroProps) {
         <div className="h-20" /> {/* spacer под header */}
 
         {/* ── 3-колоночная сетка ────────────────────────────────────── */}
-        <div className="flex-1 max-w-[1500px] mx-auto w-full px-8
+        <div className="flex-1 max-w-[1500px] mx-auto w-full px-4 sm:px-8
                         grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 
           {/* LEFT: круглое блюдо (4 колонки) */}
@@ -179,8 +179,8 @@ export function PremiumHero({ dishes, onScrollToFilters }: PremiumHeroProps) {
                     ease="power3.out"
                     from={{ opacity: 0, y: 40 }}
                     threshold={0}
-                    className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl
-                               font-extrabold text-zinc-900 dark:text-white leading-tight"
+                    className="text-[clamp(1.9rem,8vw,4.5rem)]
+                               font-extrabold text-zinc-900 dark:text-white leading-[1.08] text-balance"
                   >
                     {currentDish.name}
                   </SplitText>

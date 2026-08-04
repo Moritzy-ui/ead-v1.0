@@ -27,7 +27,7 @@ export function About() {
           <div className="glass-card rounded-2xl p-8">
             <h2 className="text-2xl font-bold mb-4">Tech Stack</h2>
             <div className="flex flex-wrap gap-3">
-              {['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'i18next', 'TheMealDB API'].map((tech) => (
+              {['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Supabase', 'PostgreSQL', 'OpenAI API'].map((tech) => (
                 <span
                   key={tech}
                   className="px-4 py-2 rounded-full bg-zinc-100 dark:bg-zinc-800 text-sm font-medium"

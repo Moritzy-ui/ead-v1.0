@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { getDishById } from '@/api/mealdb';
+import { getDishById } from '@/api/recipes';
 import { Dish } from '@/types/dish';
 import { VideoModal } from '@/features/video/VideoModal';
 import { SplitText } from '@/components/ui/SplitText';

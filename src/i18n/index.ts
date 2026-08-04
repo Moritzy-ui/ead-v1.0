@@ -5,7 +5,7 @@ const resources = {
   en: {
     translation: {
       // Header
-      'brand.name': 'Digital Food Menu',
+      'brand.name': 'Forkful',
       'nav.home': 'Home',
       'nav.about': 'About',
       'nav.calculator': 'Fridge',
@@ -50,7 +50,7 @@ const resources = {
       'dish.instructions': 'Instructions',
       'dish.tags': 'Tags',
       'dish.watchVideo': 'Watch Video',
-      'dish.backToMenu': '← Back to Menu',
+      'dish.backToMenu': ' Back to Menu',
       'dish.source': 'Source',
       'dish.noVideo': 'No video available',
 
@@ -60,7 +60,7 @@ const resources = {
 
       // About
       'about.title': 'About Us',
-      'about.content': "Digital Food Menu is a premium restaurant showcase that brings the world's finest recipes to your screen. Explore thousands of dishes from every corner of the globe.",
+      'about.content': "Forkful is a modern recipe studio with author tools, a smart fridge and an AI cooking assistant.",
       'about.mission': 'Our Mission',
       'about.missionText': 'To make culinary inspiration accessible to everyone, everywhere.',
 
@@ -77,8 +77,30 @@ const resources = {
       'catalog.loadMore': 'Load more',
       'catalog.loaded': '— {{count}} dishes loaded —',
 
+      // AI Fridge Chef
+      'ai.title': 'AI Fridge Chef',
+      'ai.subtitle': 'Ask what you can cook with your ingredients',
+      'ai.promptWhatCanICook': 'What can I cook?',
+      'ai.promptSuggest3': 'Suggest 3 dishes',
+      'ai.promptMissing': 'What ingredients are missing?',
+      'ai.promptHealthy': 'Make it healthier',
+      'ai.promptShoppingList': 'Give me a shopping list',
+      'ai.popularCombinations': 'Try popular combinations',
+      'ai.askChef': 'Ask AI Chef',
+      'ai.askWithIngredients': 'Ask AI Chef with these ingredients',
+      'ai.selectedIngredients': 'Selected ingredients',
+      'ai.selectedCount': '{{count}} selected',
+      'ai.clearAll': 'Clear all',
+      'ai.notConfigured': 'AI service is not configured yet',
+      'ai.close': 'Close AI Fridge Chef',
+      'ai.send': 'Send message',
+      'ai.loading': 'Thinking...',
+      'ai.empty': 'Select ingredients or ask AI to suggest meals from your fridge.',
+      'ai.fridgeEmptyHint': 'Select ingredients or ask AI to suggest meals from your fridge.',
+      'ai.inputPlaceholder': 'Ask about your fridge...',
+
       // Footer
-      'footer.description': 'Premium digital restaurant showcase',
+      'footer.description': 'Recipes, a smart fridge and an AI cooking assistant',
       'footer.social': 'Follow us',
       'footer.contact': 'Contact',
       'footer.aboutUs': 'About Us',
@@ -96,7 +118,7 @@ const resources = {
   ru: {
     translation: {
       // Header
-      'brand.name': 'Digital Food Menu',
+      'brand.name': 'Forkful',
       'nav.home': 'Главная',
       'nav.about': 'О нас',
       'nav.calculator': 'Холодильник',
@@ -141,7 +163,7 @@ const resources = {
       'dish.instructions': 'Рецепт',
       'dish.tags': 'Теги',
       'dish.watchVideo': 'Смотреть видео',
-      'dish.backToMenu': '← Назад в меню',
+      'dish.backToMenu': 'Назад в меню',
       'dish.source': 'Источник',
       'dish.noVideo': 'Видео недоступно',
 
@@ -151,7 +173,7 @@ const resources = {
 
       // About
       'about.title': 'О нас',
-      'about.content': 'Digital Food Menu — премиальная цифровая витрина ресторана. Исследуйте тысячи блюд из каждого уголка планеты.',
+      'about.content': 'Forkful — современная платформа рецептов с кабинетом автора, умным холодильником и AI-помощником.',
       'about.mission': 'Наша миссия',
       'about.missionText': 'Сделать кулинарное вдохновение доступным для каждого.',
 
@@ -168,8 +190,30 @@ const resources = {
       'catalog.loadMore': 'Загрузить ещё',
       'catalog.loaded': '— {{count}} блюд загружено —',
 
+      // AI Fridge Chef
+      'ai.title': 'AI Fridge Chef',
+      'ai.subtitle': 'Спросите, что можно приготовить из ваших ингредиентов',
+      'ai.promptWhatCanICook': 'Что я могу приготовить?',
+      'ai.promptSuggest3': 'Предложи 3 блюда',
+      'ai.promptMissing': 'Каких ингредиентов не хватает?',
+      'ai.promptHealthy': 'Сделай полезнее',
+      'ai.promptShoppingList': 'Составь список покупок',
+      'ai.popularCombinations': 'Попробуйте популярные комбинации',
+      'ai.askChef': 'Спросить AI Chef',
+      'ai.askWithIngredients': 'Спросить AI Chef с этими ингредиентами',
+      'ai.selectedIngredients': 'Выбранные ингредиенты',
+      'ai.selectedCount': 'Выбрано: {{count}}',
+      'ai.clearAll': 'Очистить всё',
+      'ai.notConfigured': 'AI сервис пока не настроен',
+      'ai.close': 'Закрыть AI Fridge Chef',
+      'ai.send': 'Отправить сообщение',
+      'ai.loading': 'Думаю...',
+      'ai.empty': 'Выберите ингредиенты или спросите AI, что приготовить из холодильника.',
+      'ai.fridgeEmptyHint': 'Выберите ингредиенты или спросите AI, что приготовить из холодильника.',
+      'ai.inputPlaceholder': 'Спросите про ваш холодильник...',
+
       // Footer
-      'footer.description': 'Премиальная цифровая витрина ресторана',
+      'footer.description': 'Рецепты, умный холодильник и AI-помощник',
       'footer.social': 'Мы в соцсетях',
       'footer.contact': 'Контакты',
       'footer.aboutUs': 'О нас',
@@ -188,7 +232,7 @@ const resources = {
   kr: {
     translation: {
       // Header
-      'brand.name': 'Digital Food Menu',
+      'brand.name': 'Forkful',
       'nav.home': 'Башкы бет',
       'nav.about': 'Биз жөнүндө',
       'nav.calculator': 'Муздаткыч',
@@ -233,7 +277,7 @@ const resources = {
       'dish.instructions': 'Рецепт',
       'dish.tags': 'Тэгдер',
       'dish.watchVideo': 'Видео көрүү',
-      'dish.backToMenu': '← Менюга кайтуу',
+      'dish.backToMenu': ' Менюга кайтуу',
       'dish.source': 'Булак',
       'dish.noVideo': 'Видео жок',
 
@@ -243,7 +287,7 @@ const resources = {
 
       // About
       'about.title': 'Биз жөнүндө',
-      'about.content': 'Digital Food Menu — дүйнөнүн эң мыкты рецепттерин сунуштаган премиум тамак-аш витринасы.',
+      'about.content': 'Forkful — автордук кабинет, акылдуу муздаткыч жана AI жардамчысы бар рецепт платформасы.',
       'about.mission': 'Биздин максат',
       'about.missionText': 'Ашпоздук шыктануусун баарына жеткирүү.',
 
@@ -260,8 +304,30 @@ const resources = {
       'catalog.loadMore': 'Дагы жүктөө',
       'catalog.loaded': '— {{count}} тамак жүктөлдү —',
 
+      // AI Fridge Chef
+      'ai.title': 'AI Fridge Chef',
+      'ai.subtitle': 'Ингредиенттериңизден эмне бышырса болорун сураңыз',
+      'ai.promptWhatCanICook': 'Эмне бышырсам болот?',
+      'ai.promptSuggest3': '3 тамак сунушта',
+      'ai.promptMissing': 'Кайсы ингредиенттер жетишпейт?',
+      'ai.promptHealthy': 'Пайдалуураак кыл',
+      'ai.promptShoppingList': 'Сатып алуу тизмесин бер',
+      'ai.popularCombinations': 'Популярдуу айкалыштарды көрүңүз',
+      'ai.askChef': 'AI Chefтен сура',
+      'ai.askWithIngredients': 'Бул ингредиенттер менен AI Chefтен сура',
+      'ai.selectedIngredients': 'Тандалган ингредиенттер',
+      'ai.selectedCount': '{{count}} тандалды',
+      'ai.clearAll': 'Баарын тазалоо',
+      'ai.notConfigured': 'AI кызматы азырынча жөндөлө элек',
+      'ai.close': 'AI Fridge Chefти жабуу',
+      'ai.send': 'Билдирүү жөнөтүү',
+      'ai.loading': 'Ойлонуп жатат...',
+      'ai.empty': 'Ингредиенттерди тандаңыз же муздаткычыңыздан тамак сунуштоону AIдан сураңыз.',
+      'ai.fridgeEmptyHint': 'Ингредиенттерди тандаңыз же муздаткычыңыздан тамак сунуштоону AIдан сураңыз.',
+      'ai.inputPlaceholder': 'Муздаткычыңыз жөнүндө сураңыз...',
+
       // Footer
-      'footer.description': 'Премиум санариптик ресторан витринасы',
+      'footer.description': 'Рецепттер, акылдуу муздаткыч жана AI жардамчысы',
       'footer.social': 'Бизди байкаңыз',
       'footer.contact': 'Байланыш',
       'footer.aboutUs': 'Биз жөнүндө',

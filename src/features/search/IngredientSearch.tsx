@@ -144,12 +144,12 @@ export function IngredientSearch({
             transition={{ duration: 0.22, ease: 'easeOut' }}
             className="absolute top-full left-0 w-full mt-2 z-[150]
                        rounded-2xl shadow-2xl overflow-hidden
-                       bg-neutral-900/90 backdrop-blur-xl
-                       border border-white/[0.08]"
+                       bg-white/95 dark:bg-neutral-900/90 backdrop-blur-xl
+                       border border-zinc-200/80 dark:border-white/[0.08]"
           >
             {/* Header: счётчик + переключатель AND/OR (Задача 3) */}
             <div className="flex items-center justify-between px-4 py-3
-                            border-b border-white/[0.07] gap-3 flex-wrap">
+                            border-b border-zinc-200/80 dark:border-white/[0.07] gap-3 flex-wrap">
 
               {/* Левая часть: лейбл + счётчик */}
               <div className="flex items-center gap-2">
@@ -166,13 +166,13 @@ export function IngredientSearch({
 
               {/* Правая часть: AND/OR переключатель */}
               <div className="flex items-center gap-2">
-                <div className="flex rounded-lg overflow-hidden border border-white/10 text-[11px] font-semibold">
+                <div className="flex rounded-lg overflow-hidden border border-zinc-200 dark:border-white/10 text-[11px] font-semibold">
                   <button
                     onClick={() => onMatchTypeChange('any')}
                     className={`px-3 py-1.5 transition-colors duration-150 ${
                       matchType === 'any'
                         ? 'bg-orange-500 text-white'
-                        : 'text-zinc-500 hover:text-zinc-300 hover:bg-white/5'
+                        : 'text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 dark:hover:text-zinc-300 dark:hover:bg-white/5'
                     }`}
                   >
                     {t('ingredient.any')}
@@ -182,7 +182,7 @@ export function IngredientSearch({
                     className={`px-3 py-1.5 transition-colors duration-150 ${
                       matchType === 'all'
                         ? 'bg-orange-500 text-white'
-                        : 'text-zinc-500 hover:text-zinc-300 hover:bg-white/5'
+                        : 'text-zinc-500 hover:text-zinc-900 hover:bg-zinc-100 dark:hover:text-zinc-300 dark:hover:bg-white/5'
                     }`}
                   >
                     {t('ingredient.all')}
@@ -205,7 +205,7 @@ export function IngredientSearch({
             {/* Подсказка для режима */}
             {selectedIngredients.length > 0 && (
               <div className="px-4 pt-2 pb-0">
-                <p className="text-[11px] text-zinc-600">
+                <p className="text-[11px] text-zinc-500 dark:text-zinc-600">
                   {matchType === 'any' ? t('ingredient.hintAny') : t('ingredient.hintAll')}
                 </p>
               </div>
@@ -214,11 +214,11 @@ export function IngredientSearch({
             {/* Сетка карточек ингредиентов */}
             <div className="max-h-72 overflow-y-auto scrollbar-thin p-3">
               {availableIngredients.length === 0 ? (
-                <div className="py-8 text-center text-sm text-zinc-600">
+                <div className="py-8 text-center text-sm text-zinc-500 dark:text-zinc-600">
                   {t('ingredient.loading')}
                 </div>
               ) : filtered.length === 0 ? (
-                <div className="py-8 text-center text-sm text-zinc-600">
+                <div className="py-8 text-center text-sm text-zinc-500 dark:text-zinc-600">
                   {t('ingredient.notFound')}
                 </div>
               ) : (
@@ -237,8 +237,8 @@ export function IngredientSearch({
                           w-full px-3 py-2.5 rounded-xl text-sm text-left
                           border transition-all duration-200 ease-in-out cursor-pointer
                           ${active
-                            ? 'border-orange-500 bg-orange-500/10 text-white font-medium shadow-lg shadow-orange-500/10'
-                            : 'border-white/[0.06] bg-white/[0.03] text-neutral-400 hover:border-white/20 hover:text-neutral-200 hover:bg-white/[0.06]'
+                            ? 'border-orange-500 bg-orange-500/10 text-orange-700 font-medium shadow-lg shadow-orange-500/10 dark:text-white'
+                            : 'border-zinc-200 bg-zinc-50 text-zinc-600 hover:border-orange-300 hover:text-zinc-900 hover:bg-white dark:border-white/[0.06] dark:bg-white/[0.03] dark:text-neutral-400 dark:hover:border-white/20 dark:hover:text-neutral-200 dark:hover:bg-white/[0.06]'
                           }
                         `}
                       >
@@ -255,8 +255,8 @@ export function IngredientSearch({
             </div>
 
             {/* Footer */}
-            <div className="px-4 py-2.5 border-t border-white/[0.07]">
-              <p className="text-[11px] text-zinc-700">
+            <div className="px-4 py-2.5 border-t border-zinc-200/80 dark:border-white/[0.07]">
+              <p className="text-[11px] text-zinc-500 dark:text-zinc-700">
                 {t('ingredient.counter', { shown: filtered.length, total: availableIngredients.length })}
               </p>
             </div>
